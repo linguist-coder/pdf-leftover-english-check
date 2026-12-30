@@ -1,0 +1,4 @@
+venv/
+__pycache__/
+*_latin/
+*_latin_[0-9]*/
